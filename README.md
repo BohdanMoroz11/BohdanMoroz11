@@ -14,3 +14,5 @@ Full-stack TypeScript engineer in Sofia, Bulgaria. I build production systems fo
 - [**life-hub**](https://github.com/BohdanMoroz11/life-hub): personal apps built with agents for an audience of one.
 
 [bohdanmoroz.com](https://bohdanmoroz.com) · [CV](https://bohdanmoroz.com/cv) · [LinkedIn](https://www.linkedin.com/in/bohdan-moroz-dev/) · open to freelance
+
+<sub>Earlier projects (2020–2023) live on my old account, [Bekert](https://github.com/Bekert).</sub>
